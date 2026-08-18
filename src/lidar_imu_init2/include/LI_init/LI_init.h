@@ -85,6 +85,8 @@ struct CalibState {
         this->ang_acc = b.ang_acc;
         this->linear_vel = b.linear_vel;
         this->linear_acc = b.linear_acc;
+        this->rot_end = b.rot_end;
+        this->timeStamp = b.timeStamp;
         return *this;
     };
 };
